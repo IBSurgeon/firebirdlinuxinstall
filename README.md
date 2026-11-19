@@ -35,6 +35,9 @@ sudo chmod +x fb_vanilla-30.sh
 sudo ./fb_vanilla-30.sh
 ```
 
+## Encryption plugin
+Step-by-step guide to install the IBSurgeon encryption plugin on vanilla Firebird 3.0, 4.0, 5.0 (AlmaLinux 9): [docs/encryption-plugin-almalinux9.md](docs/encryption-plugin-almalinux9.md)
+
 ## Where are old versions?
 They are in old_version folder https://github.com/IBSurgeon/firebirdlinuxinstall/tree/main/old_version
 
